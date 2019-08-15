@@ -1,0 +1,3 @@
+The following permission pack contains basic brushes and can be safely assigned to users on a creative server:
+- [`fawe.voxelbrush`](https://github.com/IntellectualSites/FastAsyncVoxelSniper/blob/master/src/main/resources/plugin.yml#L122) <br>
+For other permissions, check the [plugin.yml](https://github.com/IntellectualSites/FastAsyncVoxelSniper/blob/master/src/main/resources/plugin.yml), each command has its own permission node.
