@@ -4,7 +4,7 @@
 
 ### - [**`> Installation <`**](https://github.com/IntellectualSites/FastAsyncVoxelSniper/wiki/Installation)
 ### - **`> Chat`**[`Discord`](https://discord.gg/ngZCzbU)
-### - [**`> Source`**](/IntellectualSites/FastAsyncVoxelSniper)`
+### - [**`> Source`**](/IntellectualSites/FastAsyncVoxelSniper)
 ### - [**`> Builds <`**](https://ci.athion.net/job/FastAsyncVoxelSniper-1.13+/)
 ### - [**`> Commands <`**](/IntellectualSites/FastAsyncVoxelSniper/wiki/Commands)
 ### - [**`> Permissions <`**](/IntellectualSites/FastAsyncVoxelSniper/wiki/Permissions)
