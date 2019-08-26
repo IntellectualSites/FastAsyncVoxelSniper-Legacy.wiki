@@ -1,5 +1,5 @@
 # `FastAsyncVoxelSniper`
-> FAVS is an addon for FastAsyncVoxelSniper that offers you a wide range of brushes and tools.
+> FAVS is an addon for FastAsyncWorldEdit that offers you a wide range of brushes and tools.
 # You must install [FAWE](https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki/Installation) in order to use it.
 
 ### - [**`> Installation <`**](https://github.com/IntellectualSites/FastAsyncVoxelSniper/wiki/Installation)
